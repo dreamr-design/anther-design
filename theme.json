@@ -1,0 +1,87 @@
+{
+  "id": "anther",
+  "name": "Anther",
+  "business": "Anther Flower Studio",
+  "description": "Anther Flower Studio, a fictional five-person editorial flower studio in a former print works in Kensington, Philadelphia. It sells weekly and fortnightly subscriptions (the Posy, the Armful, the Statement, and the Studio plan for offices and events), weddings and events, and small workshops, all from fourteen farms within sixty miles. The site is dressed as the studio's weekly magazine, \"Anther Weekly, No. 39\".",
+  "niche": "An editorial flower studio: weekly subscriptions, events, and workshops",
+  "keyword": "florist",
+  "category": "ecommerce",
+  "tags": [
+    "florist",
+    "flowers",
+    "subscription",
+    "editorial",
+    "magazine",
+    "seasonal",
+    "wedding"
+  ],
+  "pages": [
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "Anther Flower Studio: seasonal flowers, weekly, from Kensington",
+      "description": "Anther is an editorial flower studio in Kensington, Philadelphia. Weekly and fortnightly flower subscriptions, weddings and events, and workshops, all grown within 60 miles."
+    },
+    {
+      "slug": "pricing",
+      "path": "/pricing/",
+      "title": "Subscriptions and rates: Anther Flower Studio",
+      "description": "Weekly or fortnightly flower subscriptions from Anther in Philadelphia: the Posy, the Armful, the Statement, and the Studio plan for offices and events. Skip any week."
+    },
+    {
+      "slug": "about",
+      "path": "/about/",
+      "title": "The studio: Anther Flower Studio, Kensington",
+      "description": "The story of Anther, a seasonal flower studio in Kensington, Philadelphia: five florists, fourteen local farms, no floral foam, and a weekly market report."
+    },
+    {
+      "slug": "contact",
+      "path": "/contact/",
+      "title": "Write to the studio: Anther Flower Studio",
+      "description": "Write to Anther Flower Studio about a subscription, a wedding, an event or a workshop seat. Find the Coral Street studio in Kensington, Philadelphia, its hours and delivery days."
+    },
+    {
+      "slug": "blog",
+      "path": "/blog/",
+      "title": "The journal: notes from Anther Flower Studio",
+      "description": "Notes from the cutting room at Anther in Kensington, Philadelphia: the Monday farm run, flower care, foam-free mechanics, weddings in a frost, and what is coming into season."
+    },
+    {
+      "slug": "blog-post",
+      "path": null,
+      "title": "A journal note: Anther Flower Studio",
+      "description": "One note from the cutting room at Anther Flower Studio in Kensington, Philadelphia: the farm run, flower care, foam-free mechanics and what is coming into season."
+    }
+  ],
+  "palette": {
+    "accent": "#2433c9",
+    "tokens": {
+      "paper": "#f2f1ed",
+      "paper-2": "#e6e4dd",
+      "card": "#fbfaf7",
+      "line": "#cfccc4",
+      "ink": "#121212",
+      "ink-2": "#55534e",
+      "on-dark": "#f2f1ed",
+      "mist": "#a9a7a0",
+      "line-dark": "#34332f",
+      "delph": "#2433c9",
+      "delph-deep": "#18228f",
+      "delph-soft": "#dadcf6",
+      "pollen": "#dceb5a",
+      "pollen-deep": "#c3d43a"
+    }
+  },
+  "fonts": [
+    "Familjen Grotesk",
+    "Noto Serif Display"
+  ],
+  "features": {
+    "credit": true,
+    "chatsy": true,
+    "slapform": true
+  },
+  "license": "free",
+  "status": "approved",
+  "version": "0.1.0"
+}
